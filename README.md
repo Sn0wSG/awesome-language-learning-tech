@@ -32,6 +32,7 @@ Open-source algorithms, memory scheduling engines, and flashcard management ecos
 - [FSRS (Free Spaced Repetition Scheduler)](https://github.com/open-spaced-repetition/fsrs4anki) — Modern, open-source spaced repetition algorithm based on the DSR (Difficulty, Stability, Retrievability) memory model.
 - [Mnemosyne](https://github.com/mnemosyne-proj/mnemosyne-proj) — Open-source flashcard software project designed for memory research and long-term data collection on forgetting curves.
 - [RemNote Open Modules](https://github.com/remnote) — Spaced repetition and knowledge-base framework optimized for combined note-taking and flashcard generation.
+- [Zigrove](https://zigrove.com/) — Mandarin flashcards and scheduled reviews for recalling character meanings and typing pinyin with tones.
 
 ## Speech Processing & Phonetics
 
